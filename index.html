@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Oriental Fusion</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#d9c2e9;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:20px;
+}
+
+header img{
+    width:90%;
+    max-width:900px;
+    border-radius:15px;
+    border:3px solid #333;
+}
+
+.logo{
+    font-size:3rem;
+    font-family:cursive;
+    margin:20px 0;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    background:#c88dd8;
+    padding:15px;
+    border-radius:10px;
+    margin:10px 20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#0000cc;
+    font-weight:bold;
+    font-size:20px;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:900px;
+    margin:auto;
+}
+
+/* Menu */
+.menu{
+    padding:40px 20px;
+}
+
+.menu h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.menu-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 15px;
+}
+
+/* Timing */
+.timing{
+    padding:40px;
+}
+
+.timing-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    max-width:600px;
+    margin:auto;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+    padding:40px;
+}
+
+.contact input,
+.contact textarea{
+    width:80%;
+    max-width:500px;
+    padding:12px;
+    margin:10px;
+}
+
+button{
+    padding:12px 25px;
+    background:#c88dd8;
+    border:none;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .logo{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="restaurant.jpg" alt="Restaurant Banner">
+<div class="logo">The Oriental Fusion</div>
+</header>
+
+<nav>
+<a href="#">HOME</a>
+<a href="#menu">MENU</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+<section class="hero" id="about">
+<h2>Welcome to The Oriental Fusion</h2>
+<p>
+A warm restaurant concept with handcrafted dishes,
+elegant interiors and a menu built around fresh
+ingredients, spice and comfort.
+</p>
+</section>
+
+<section class="menu" id="menu">
+<h2>Our Popular Dishes</h2>
+
+<div class="menu-container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<h3>Chinese Noodles</h3>
+<p>Fresh handmade noodles with oriental flavors.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<h3>Pizza</h3>
+<p>Cheesy and delicious wood-fired pizza.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<h3>Healthy Salad</h3>
+<p>Fresh vegetables and healthy ingredients.</p>
+</div>
+
+</div>
+</section>
+
+<section class="timing">
+<div class="timing-box">
+<h2>Opening Hours</h2>
+<ul>
+<li>Monday - Friday : 8 AM - 11 PM</li>
+<li>Saturday : 9 AM - 12 PM</li>
+<li>Sunday : 9 AM - 12 PM</li>
+</ul>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name"><br>
+
+<input type="email" placeholder="Your Email"><br>
+
+<textarea rows="5" placeholder="Message"></textarea><br>
+
+<button>Send Message</button>
+</section>
+
+<footer>
+© 2026 The Oriental Fusion | All Rights Reserved
+</footer>
+
+</body>
+</html>
